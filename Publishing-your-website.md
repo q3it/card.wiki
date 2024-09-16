@@ -24,3 +24,5 @@ url: "https://customdomain.com"
 <span style="color:blue">some *blue* text</span>
 
 \textcolor{red}{el\_diego}
+
+diego\_bedoya\_castro
