@@ -10,3 +10,15 @@ If you want to site to be available at `https://<username>.github.io`:
 baseurl: "/"
 url: "https://username.github.io"
 ```
+Now, after under Settings -> Pages choose `gh-pages` as the branch from which the site is deployed
+
+# Using a custom domain
+
+***
+If you want to site to be available at `https://customdomain.com`:
+Change the `_config.yml` as:
+
+```
+baseurl: ""
+url: "https://customdomain.com"
+```
