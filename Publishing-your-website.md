@@ -21,4 +21,6 @@ baseurl: ""
 url: "https://customdomain.com"
 ```
 
+```
 <span style="color:blue">Texto *rojo cursiva* normal</span>
+```
