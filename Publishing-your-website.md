@@ -16,7 +16,7 @@ Now, after under Settings -> Pages choose `gh-pages` as the branch from which th
 If you want to site to be available at `https://customdomain.com`:
 Change the `_config.yml` as:
 
-```ruby
+```c
 baseurl: ""
 url: "https://customdomain.com"
 ```
