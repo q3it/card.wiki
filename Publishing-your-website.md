@@ -5,7 +5,7 @@ If you want to site to be available at `https://<username>.github.io`:
  1. While forking (i.e. after you have clicked "Use this template"), name the repository as "username.github.io"
  2. Change the `_config.yml` like this:
 
-```bash
+```ruby
 baseurl: "/"
 url: "https://username.github.io"
 ```
@@ -16,7 +16,7 @@ Now, after under Settings -> Pages choose `gh-pages` as the branch from which th
 If you want to site to be available at `https://customdomain.com`:
 Change the `_config.yml` as:
 
-```php
+```ruby
 baseurl: ""
 url: "https://customdomain.com"
 ```
